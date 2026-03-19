@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad — La Calculadora del Químico</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap');
+
+        :root {
+            --indigo: #4f46e5;
+            --indigo-dark: #3730a3;
+            --indigo-light: #eef2ff;
+            --slate: #0f172a;
+            --slate-mid: #475569;
+            --slate-light: #f8fafc;
+            --border: #e2e8f0;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--slate-light);
+            color: var(--slate);
+            line-height: 1.7;
+        }
+
+        header {
+            background: var(--indigo);
+            color: white;
+            padding: 60px 24px 50px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: -60px; right: -60px;
+            width: 300px; height: 300px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 50%;
+        }
+        header::after {
+            content: '';
+            position: absolute;
+            bottom: -80px; left: -40px;
+            width: 250px; height: 250px;
+            background: rgba(255,255,255,0.04);
+            border-radius: 50%;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.15);
+            border: 1px solid rgba(255,255,255,0.25);
+            color: white;
+            font-size: 11px;
+            font-weight: 500;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            padding: 6px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-family: 'DM Serif Display', serif;
+            font-size: clamp(2rem, 5vw, 3rem);
+            font-weight: 400;
+            line-height: 1.15;
+            margin-bottom: 12px;
+        }
+
+        header p {
+            font-size: 14px;
+            opacity: 0.75;
+            font-weight: 300;
+        }
+
+        .container {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 48px 24px 80px;
+        }
+
+        .intro-box {
+            background: var(--indigo-light);
+            border: 1px solid #c7d2fe;
+            border-left: 4px solid var(--indigo);
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin-bottom: 40px;
+            font-size: 15px;
+            color: var(--indigo-dark);
+            font-weight: 500;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.4rem;
+            font-weight: 400;
+            color: var(--slate);
+            margin-bottom: 14px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h2 .num {
+            background: var(--indigo);
+            color: white;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 11px;
+            font-weight: 500;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        p {
+            font-size: 15px;
+            color: var(--slate-mid);
+            margin-bottom: 12px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 12px 0;
+        }
+
+        ul li {
+            font-size: 15px;
+            color: var(--slate-mid);
+            padding: 6px 0 6px 20px;
+            position: relative;
+        }
+
+        ul li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--indigo);
+            font-size: 13px;
+        }
+
+        .highlight {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin: 16px 0;
+        }
+
+        .highlight strong {
+            color: var(--slate);
+            font-weight: 500;
+        }
+
+        footer {
+            text-align: center;
+            padding: 32px 24px;
+            border-top: 1px solid var(--border);
+            font-size: 13px;
+            color: #94a3b8;
+        }
+
+        footer strong {
+            color: var(--indigo);
+        }
+
+        .last-updated {
+            text-align: right;
+            font-size: 12px;
+            color: #94a3b8;
+            margin-bottom: 32px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="badge">Documento Legal</div>
+    <h1>Política de Privacidad</h1>
+    <p>La Calculadora del Químico · App Multitareas Analítica</p>
+</header>
+
+<div class="container">
+
+    <p class="last-updated">Última actualización: marzo 2026</p>
+
+    <div class="intro-box">
+        Esta aplicación no recopila, almacena ni comparte ningún dato personal del usuario. Su funcionamiento es completamente local y offline.
+    </div>
+
+    <section>
+        <h2><span class="num">1</span> Información General</h2>
+        <p>La Calculadora del Químico es una aplicación Android desarrollada como herramienta de cálculo científico para profesionales y estudiantes de química analítica. Esta política describe cómo manejamos la información en relación con el uso de la app.</p>
+    </section>
+
+    <section>
+        <h2><span class="num">2</span> Datos que NO recopilamos</h2>
+        <p>La aplicación <strong>no recopila</strong> ningún tipo de información personal. Específicamente:</p>
+        <ul>
+            <li>No recopilamos nombre, correo electrónico ni ningún dato de identificación</li>
+            <li>No accedemos a la ubicación del dispositivo</li>
+            <li>No accedemos a la cámara, micrófono ni archivos del dispositivo</li>
+            <li>No recopilamos datos de uso ni estadísticas de comportamiento</li>
+            <li>No utilizamos cookies ni tecnologías de rastreo</li>
+            <li>No enviamos ningún dato a servidores externos</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2><span class="num">3</span> Funcionamiento Offline</h2>
+        <p>La Calculadora del Químico funciona completamente sin conexión a internet. Todos los cálculos se realizan localmente en el dispositivo del usuario.</p>
+        <div class="highlight">
+            <strong>Sin permiso de internet:</strong> La aplicación no solicita ni requiere el permiso <code>INTERNET</code> de Android. Es imposible que transmita datos fuera del dispositivo.
+        </div>
+    </section>
+
+    <section>
+        <h2><span class="num">4</span> Almacenamiento Local</h2>
+        <p>Los datos ingresados por el usuario (valores numéricos en las calculadoras) se mantienen únicamente en la memoria temporal de la aplicación durante la sesión activa. Al cerrar la app, estos datos no se conservan.</p>
+        <ul>
+            <li>No se escribe ningún archivo en el almacenamiento del dispositivo</li>
+            <li>No se utiliza ninguna base de datos local persistente</li>
+            <li>Los datos de sesión se eliminan al cerrar la aplicación</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2><span class="num">5</span> Terceros</h2>
+        <p>La aplicación no integra SDKs de terceros, servicios de análisis, redes publicitarias ni herramientas de seguimiento de ningún tipo.</p>
+        <div class="highlight">
+            <strong>Sin anuncios:</strong> La app no contiene publicidad y no comparte datos con anunciantes.
+        </div>
+    </section>
+
+    <section>
+        <h2><span class="num">6</span> Menores de Edad</h2>
+        <p>Esta aplicación es una herramienta de cálculo científico de uso general. No está dirigida específicamente a menores de 13 años, y dado que no recopilamos ningún dato, no existe riesgo para ningún grupo de usuarios.</p>
+    </section>
+
+    <section>
+        <h2><span class="num">7</span> Cambios a esta Política</h2>
+        <p>Si en el futuro se realizan cambios a esta política de privacidad, la fecha de "Última actualización" será modificada. Se recomienda revisar esta página periódicamente.</p>
+    </section>
+
+    <section>
+        <h2><span class="num">8</span> Contacto</h2>
+        <p>Si tienes preguntas o comentarios sobre esta política de privacidad, puedes contactarnos a través de la página de la aplicación en Google Play Store.</p>
+    </section>
+
+</div>
+
+<footer>
+    <p><strong>La Calculadora del Químico</strong> · App Multitareas Analítica</p>
+    <p style="margin-top:6px;">© 2026 · Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
